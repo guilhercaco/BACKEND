@@ -1,0 +1,25 @@
+get http://localhost:3000/
+
+### get u
+get http://localhost:3000/usuarios
+
+### get au
+get http://localhost:3000/usuario/1
+
+### cadastro
+post http://localhost:3000/cadastro
+Content-Type: application/json
+
+{
+    "nome":"Pedro",
+    "email":"pedro@gmail.com"
+}
+### PUT
+put http://localhost:3000/editar/1
+Content-Type: application/json
+
+{
+    "nome":"joao Vitor"
+}
+### deletar
+delete http://localhost:3000/deletar/1
